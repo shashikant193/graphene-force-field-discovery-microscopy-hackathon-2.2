@@ -1,0 +1,256 @@
+{
+  "low_noise_targets": {
+    "shell_ideal_r_A": [
+      1.42,
+      2.46,
+      2.84,
+      3.76,
+      4.26
+    ],
+    "obs_dr_A": [
+      0.14070816720341228,
+      0.14032084645891407,
+      0.11995430906080573,
+      0.0570844585961896,
+      -0.0041380998246092204
+    ],
+    "obs_sem_A": [
+      0.017984743219304797,
+      0.028380029195482978,
+      0.02963490881179987,
+      0.06659678310085032,
+      0.015
+    ],
+    "pbe_dr_A": [
+      0.1893,
+      0.0665,
+      0.0184,
+      0.03,
+      0.0091
+    ],
+    "site_avg_si2_A": 1.6990222039959173,
+    "site_avg_si2_sem_A": 0.02510977753866662,
+    "n_time_avg_sites": 4,
+    "time_avg_sites": [
+      {
+        "site_id": 3,
+        "split": "train",
+        "n_frames": 7,
+        "jitter_A": 0.5644,
+        "sem_A": 0.2133
+      },
+      {
+        "site_id": 8,
+        "split": "train",
+        "n_frames": 4,
+        "jitter_A": 0.3465,
+        "sem_A": 0.1732
+      },
+      {
+        "site_id": 10,
+        "split": "train",
+        "n_frames": 2,
+        "jitter_A": 0.3088,
+        "sem_A": 0.2183
+      },
+      {
+        "site_id": 11,
+        "split": "test",
+        "n_frames": 3,
+        "jitter_A": 0.2999,
+        "sem_A": 0.1732
+      }
+    ]
+  },
+  "models": {
+    "R3a_init": {
+      "params": {
+        "chi_SiC": 0.9776,
+        "lam1_SiC_shift": 0.0,
+        "lam2_SiC_shift": 0.0,
+        "h_Si": -0.59825,
+        "c_Si_scale": 1.0
+      },
+      "drs": [
+        0.157,
+        0.0373,
+        -0.0041,
+        0.0114,
+        -0.002
+      ],
+      "strain_chi2": 6.399,
+      "physics": {
+        "si3_r3d_A": 1.752,
+        "si3_r_proj_A": 1.5821,
+        "si3_height_A": 1.4905,
+        "si3_k_eV_A2": 38.34,
+        "si2_r3d_A": 1.7568,
+        "si2_r_proj_A": 1.5671,
+        "si2_height_A": 1.9248,
+        "dft_geom_rmse_A": 0.4161
+      },
+      "denoised_train": {
+        "n": 3,
+        "rmsd_mean_A": 0.2712,
+        "rmsd_median_A": 0.2881,
+        "pred_sic_A": 1.6216,
+        "obs_sic_A": 1.5363,
+        "bond_mae_A": 0.1004,
+        "bond_bias_A": 0.0853
+      },
+      "denoised_test": {
+        "n": 1,
+        "rmsd_mean_A": 0.1638,
+        "rmsd_median_A": 0.1638,
+        "pred_sic_A": 1.7197,
+        "obs_sic_A": 1.6049,
+        "bond_mae_A": 0.1149,
+        "bond_bias_A": 0.1149
+      },
+      "raw_test_si3": {
+        "n": 5,
+        "rmsd_mean_A": 0.2377,
+        "rmsd_median_A": 0.254,
+        "pred_sic_A": 1.7456,
+        "obs_sic_A": 1.5931,
+        "bond_mae_A": 0.1644,
+        "bond_bias_A": 0.1525
+      },
+      "raw_test_si2": {
+        "n": 10,
+        "rmsd_mean_A": 0.2547,
+        "rmsd_median_A": 0.229,
+        "pred_sic_A": 1.7547,
+        "obs_sic_A": 1.7513,
+        "bond_mae_A": 0.1838,
+        "bond_bias_A": 0.0034
+      }
+    },
+    "R3b_noisy_stem": {
+      "params": {
+        "chi_SiC": 0.990487374398199,
+        "lam1_SiC_shift": 0.05970295986498817,
+        "lam2_SiC_shift": -0.00781218721108785,
+        "h_Si": -0.5605985326170708,
+        "c_Si_scale": 1.0509027014733763
+      },
+      "drs": [
+        0.1221,
+        0.0327,
+        -0.0026,
+        0.0114,
+        0.0002
+      ],
+      "strain_chi2": 6.618,
+      "physics": {
+        "si3_r3d_A": 1.6445,
+        "si3_r_proj_A": 1.5471,
+        "si3_height_A": 1.217,
+        "si3_k_eV_A2": 49.13,
+        "si2_r3d_A": 1.6528,
+        "si2_r_proj_A": 1.5244,
+        "si2_height_A": 1.6975,
+        "dft_geom_rmse_A": 0.3749
+      },
+      "denoised_train": {
+        "n": 3,
+        "rmsd_mean_A": 0.2496,
+        "rmsd_median_A": 0.2677,
+        "pred_sic_A": 1.5745,
+        "obs_sic_A": 1.5363,
+        "bond_mae_A": 0.0617,
+        "bond_bias_A": 0.0382
+      },
+      "denoised_test": {
+        "n": 1,
+        "rmsd_mean_A": 0.1714,
+        "rmsd_median_A": 0.1714,
+        "pred_sic_A": 1.6799,
+        "obs_sic_A": 1.6049,
+        "bond_mae_A": 0.075,
+        "bond_bias_A": 0.075
+      },
+      "raw_test_si3": {
+        "n": 5,
+        "rmsd_mean_A": 0.2211,
+        "rmsd_median_A": 0.2289,
+        "pred_sic_A": 1.6947,
+        "obs_sic_A": 1.5931,
+        "bond_mae_A": 0.133,
+        "bond_bias_A": 0.1017
+      },
+      "raw_test_si2": {
+        "n": 10,
+        "rmsd_mean_A": 0.255,
+        "rmsd_median_A": 0.2329,
+        "pred_sic_A": 1.6875,
+        "obs_sic_A": 1.7513,
+        "bond_mae_A": 0.1846,
+        "bond_bias_A": -0.0637
+      }
+    },
+    "R3d_low_noise_stem": {
+      "params": {
+        "chi_SiC": 0.9280491073890433,
+        "lam1_SiC_shift": 0.04360099034028849,
+        "lam2_SiC_shift": -0.05982240192843749,
+        "h_Si": -0.6794497241241075,
+        "c_Si_scale": 1.7094529281778115
+      },
+      "drs": [
+        0.1795,
+        0.0609,
+        0.0062,
+        0.028,
+        0.0077
+      ],
+      "strain_chi2": 5.605,
+      "physics": {
+        "si3_r3d_A": 1.6511,
+        "si3_r_proj_A": 1.6038,
+        "si3_height_A": 1.0945,
+        "si3_k_eV_A2": 51.59,
+        "si2_r3d_A": 1.663,
+        "si2_r_proj_A": 1.5727,
+        "si2_height_A": 1.6819,
+        "dft_geom_rmse_A": 0.3712
+      },
+      "denoised_train": {
+        "n": 3,
+        "rmsd_mean_A": 0.2538,
+        "rmsd_median_A": 0.2906,
+        "pred_sic_A": 1.6299,
+        "obs_sic_A": 1.5363,
+        "bond_mae_A": 0.0936,
+        "bond_bias_A": 0.0936
+      },
+      "denoised_test": {
+        "n": 1,
+        "rmsd_mean_A": 0.2239,
+        "rmsd_median_A": 0.2239,
+        "pred_sic_A": 1.7209,
+        "obs_sic_A": 1.6049,
+        "bond_mae_A": 0.116,
+        "bond_bias_A": 0.116
+      },
+      "raw_test_si3": {
+        "n": 5,
+        "rmsd_mean_A": 0.2306,
+        "rmsd_median_A": 0.2336,
+        "pred_sic_A": 1.7137,
+        "obs_sic_A": 1.5931,
+        "bond_mae_A": 0.1383,
+        "bond_bias_A": 0.1207
+      },
+      "raw_test_si2": {
+        "n": 10,
+        "rmsd_mean_A": 0.261,
+        "rmsd_median_A": 0.2346,
+        "pred_sic_A": 1.7102,
+        "obs_sic_A": 1.7513,
+        "bond_mae_A": 0.1768,
+        "bond_bias_A": -0.0411
+      }
+    }
+  }
+}

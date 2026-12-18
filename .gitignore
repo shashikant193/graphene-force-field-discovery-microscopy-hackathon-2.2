@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.out
+*.pid
+output.op
+output.err
+.failed
+.DS_Store

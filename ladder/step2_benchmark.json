@@ -1,0 +1,287 @@
+{
+  "rung1_morse": {
+    "name": "Rung 1: Pair Morse",
+    "stability": {
+      "r0_CC_A": 1.4245,
+      "k_CC_eV_A2": 44.83,
+      "shear_G2D_Nm": 0.4,
+      "perturbed_angle_mean_deg": 105.91,
+      "perturbed_angle_std_deg": 42.36,
+      "perturbed_z_rms_A": 0.0,
+      "fmax": 0.00098,
+      "honeycomb_stable": false
+    },
+    "motifs": {
+      "si3": {
+        "r3d_mean_A": 1.773,
+        "r_proj_mean_A": 1.444,
+        "r3d_bonds_A": [
+          1.773,
+          1.773,
+          1.773
+        ],
+        "height_A": 0.9895,
+        "fmax": 0.00067
+      },
+      "si2_edge": {
+        "r3d_mean_A": 1.7615,
+        "r_proj_mean_A": 1.7504,
+        "r3d_bonds_A": [
+          1.7156,
+          1.8074
+        ],
+        "height_A": 0.0996,
+        "fmax": 2.28127
+      },
+      "si4": {
+        "r3d_mean_A": 1.7955,
+        "r_proj_mean_A": 1.7618,
+        "r3d_bonds_A": [
+          1.7841,
+          1.7934,
+          1.7991,
+          1.8053
+        ],
+        "height_A": 0.0183,
+        "fmax": 0.01059
+      }
+    },
+    "stem_patches": {
+      "si3": {
+        "n_patches": 22,
+        "core_rmsd_mean_A": 0.9119,
+        "core_rmsd_median_A": 0.8462,
+        "pred_sic_proj_mean_A": 1.7486,
+        "obs_sic_proj_mean_A": 1.5639,
+        "sic_bond_bias_A": 0.1847
+      },
+      "si2_edge": {
+        "n_patches": 59,
+        "core_rmsd_mean_A": 1.2428,
+        "core_rmsd_median_A": 1.3082,
+        "pred_sic_proj_mean_A": 1.4655,
+        "obs_sic_proj_mean_A": 1.7107,
+        "sic_bond_bias_A": -0.2453
+      },
+      "c57": {
+        "n_patches": 24,
+        "core_rmsd_mean_A": 0.7426,
+        "core_rmsd_median_A": 0.7584
+      },
+      "bulk_c": {
+        "n_patches": 20,
+        "core_rmsd_mean_A": 0.2827,
+        "core_rmsd_median_A": 0.119
+      }
+    }
+  },
+  "rung2_eam": {
+    "name": "Rung 2: EAM (isotropic)",
+    "stability": {
+      "r0_CC_A": 1.4247,
+      "k_CC_eV_A2": 42.07,
+      "shear_G2D_Nm": 0.3,
+      "perturbed_angle_mean_deg": 120.0,
+      "perturbed_angle_std_deg": 0.51,
+      "perturbed_z_rms_A": 0.0069,
+      "fmax": 0.00105,
+      "honeycomb_stable": false
+    },
+    "motifs": {
+      "si3": {
+        "r3d_mean_A": 1.8026,
+        "r_proj_mean_A": 1.4511,
+        "r3d_bonds_A": [
+          1.8026,
+          1.8026,
+          1.8027
+        ],
+        "height_A": 1.024,
+        "fmax": 0.00096
+      },
+      "si2_edge": {
+        "r3d_mean_A": 1.8939,
+        "r_proj_mean_A": 1.7448,
+        "r3d_bonds_A": [
+          1.8939,
+          1.894
+        ],
+        "height_A": 0.0235,
+        "fmax": 0.02425
+      },
+      "si4": {
+        "r3d_mean_A": 1.8447,
+        "r_proj_mean_A": 1.8447,
+        "r3d_bonds_A": [
+          1.8446,
+          1.8446,
+          1.8448,
+          1.8448
+        ],
+        "height_A": 0.0021,
+        "fmax": 0.00093
+      }
+    },
+    "stem_patches": {
+      "si3": {
+        "n_patches": 22,
+        "core_rmsd_mean_A": 0.9185,
+        "core_rmsd_median_A": 0.9153,
+        "pred_sic_proj_mean_A": 1.795,
+        "obs_sic_proj_mean_A": 1.5639,
+        "sic_bond_bias_A": 0.2311
+      },
+      "si2_edge": {
+        "n_patches": 59,
+        "core_rmsd_mean_A": 1.0661,
+        "core_rmsd_median_A": 1.0766,
+        "pred_sic_proj_mean_A": 1.6706,
+        "obs_sic_proj_mean_A": 1.7107,
+        "sic_bond_bias_A": -0.0401
+      },
+      "c57": {
+        "n_patches": 24,
+        "core_rmsd_mean_A": 0.6632,
+        "core_rmsd_median_A": 0.6564
+      },
+      "bulk_c": {
+        "n_patches": 20,
+        "core_rmsd_mean_A": 0.295,
+        "core_rmsd_median_A": 0.1258
+      }
+    }
+  },
+  "rung3_tersoff_init": {
+    "name": "Rung 3: Tersoff (bond-order)",
+    "stability": {
+      "r0_CC_A": 1.4394,
+      "k_CC_eV_A2": 41.07,
+      "shear_G2D_Nm": 166.4,
+      "perturbed_angle_mean_deg": 120.0,
+      "perturbed_angle_std_deg": 0.0,
+      "perturbed_z_rms_A": 0.0009,
+      "fmax": 0.00088,
+      "honeycomb_stable": true
+    },
+    "motifs": {
+      "si3": {
+        "r3d_mean_A": 1.752,
+        "r_proj_mean_A": 1.5821,
+        "r3d_bonds_A": [
+          1.752,
+          1.752,
+          1.752
+        ],
+        "height_A": 1.4905,
+        "fmax": 0.0008
+      },
+      "si2_edge": {
+        "r3d_mean_A": 1.7567,
+        "r_proj_mean_A": 1.5677,
+        "r3d_bonds_A": [
+          1.7564,
+          1.7569
+        ],
+        "height_A": 1.9261,
+        "fmax": 0.02091
+      },
+      "si4": {
+        "r3d_mean_A": 1.8924,
+        "r_proj_mean_A": 1.8904,
+        "r3d_bonds_A": [
+          1.8924,
+          1.8924,
+          1.8924,
+          1.8924
+        ],
+        "height_A": 0.1625,
+        "fmax": 0.00091
+      }
+    },
+    "stem_patches": {
+      "si3": {
+        "n_patches": 22,
+        "core_rmsd_mean_A": 0.2303,
+        "core_rmsd_median_A": 0.2118,
+        "pred_sic_proj_mean_A": 1.6873,
+        "obs_sic_proj_mean_A": 1.5639,
+        "sic_bond_bias_A": 0.1234
+      },
+      "si2_edge": {
+        "n_patches": 59,
+        "core_rmsd_mean_A": 0.2759,
+        "core_rmsd_median_A": 0.2527,
+        "pred_sic_proj_mean_A": 1.7768,
+        "obs_sic_proj_mean_A": 1.7107,
+        "sic_bond_bias_A": 0.0661
+      },
+      "c57": {
+        "n_patches": 24,
+        "core_rmsd_mean_A": 0.1504,
+        "core_rmsd_median_A": 0.1509
+      },
+      "bulk_c": {
+        "n_patches": 20,
+        "core_rmsd_mean_A": 0.0803,
+        "core_rmsd_median_A": 0.0659
+      }
+    }
+  },
+  "rung4_mace": {
+    "name": "Rung 4: MACE-OMAT-0 (MLFF)",
+    "stability": {
+      "r0_CC_A": 1.4206,
+      "k_CC_eV_A2": 51.13,
+      "shear_G2D_Nm": 136.1,
+      "perturbed_angle_mean_deg": 120.0,
+      "perturbed_angle_std_deg": 0.01,
+      "perturbed_z_rms_A": 0.003,
+      "honeycomb_stable": true
+    },
+    "motifs": {
+      "si3": {
+        "r3d_mean_A": 1.7718,
+        "r_proj_mean_A": 1.5952,
+        "height_A": 1.3053
+      },
+      "si2_edge": {
+        "r3d_mean_A": 1.8279,
+        "r_proj_mean_A": 1.8277,
+        "height_A": 0.0823
+      },
+      "si4": {
+        "r3d_mean_A": 1.873,
+        "r_proj_mean_A": 1.873,
+        "height_A": 0.02
+      }
+    },
+    "stem_patches": {
+      "si3": {
+        "n_patches": 22,
+        "core_rmsd_mean_A": 0.2827,
+        "core_rmsd_median_A": 0.2271,
+        "pred_sic_proj_mean_A": 1.7146,
+        "obs_sic_proj_mean_A": 1.5639,
+        "sic_bond_bias_A": 0.1507
+      },
+      "si2_edge": {
+        "n_patches": 18,
+        "core_rmsd_mean_A": 0.2975,
+        "core_rmsd_median_A": 0.2553,
+        "pred_sic_proj_mean_A": 1.8519,
+        "obs_sic_proj_mean_A": 1.7112,
+        "sic_bond_bias_A": 0.1407
+      },
+      "c57": {
+        "n_patches": 12,
+        "core_rmsd_mean_A": 0.1352,
+        "core_rmsd_median_A": 0.1272
+      },
+      "bulk_c": {
+        "n_patches": 10,
+        "core_rmsd_mean_A": 0.0733,
+        "core_rmsd_median_A": 0.0619
+      }
+    }
+  }
+}

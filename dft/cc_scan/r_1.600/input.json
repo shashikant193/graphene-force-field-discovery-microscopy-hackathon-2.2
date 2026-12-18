@@ -1,0 +1,32 @@
+{
+  "execution": {
+    "calculation_mode": "standard"
+  },
+  "discretization_parameters": {
+    "coordinates_file": "structure.extxyz",
+    "wavefunctionKEcutoff": 25.0,
+    "denseKEcutoff": 350.0,
+    "exchange_correlation_functional": "GGA-PBE",
+    "spin_polarisation": false,
+    "compute_force": true,
+    "coulomb_truncation": "2D",
+    "verbosity": 1
+  },
+  "scf_parameters": {
+    "occupations": "smearing",
+    "smearing": "mv",
+    "smearing_temperature": 300.0,
+    "conv_thr": 1e-07,
+    "NumberOfSCFIterations": 80,
+    "mixing_beta": 0.3
+  },
+  "pawdataset_parameters": {
+    "PAWdatasetRepo": "JTH2"
+  },
+  "reciprocal_space_sampling": {
+    "nkx": 12,
+    "nky": 12,
+    "nkz": 1,
+    "use_symmetry": true
+  }
+}

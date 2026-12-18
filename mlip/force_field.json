@@ -1,0 +1,25 @@
+{
+  "model": "MACE-OMAT-0-medium",
+  "device": "cpu",
+  "definition": "U = 1/2 k (r - r0)^2 per bond near the minimum; F = -k (r - r0)",
+  "cc": {
+    "r0_A": 1.4206226053920261,
+    "k_eV_per_A2": 51.13177401044252,
+    "pbe_r0_A": 1.4247,
+    "pbe_k": 45.97
+  },
+  "sic_threefold": {
+    "r0_3d_A": 1.7728709262313371,
+    "r0_projected_A": 1.5961864329511188,
+    "k_eV_per_A2": 40.669725897309085,
+    "height_A": 1.3052848815843046
+  },
+  "sic_edge": {
+    "r0_A": 1.8286746280442432,
+    "k_eV_per_A2": 34.88990282619304,
+    "height_A": 0.08230705800402838
+  },
+  "thermal_300K_projected_std_A": 0.014412834895470041,
+  "stem_histogram_sigma_A": 0.25139177254155354,
+  "shell_cutoff_A": 1.8232264150943398
+}
